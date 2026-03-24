@@ -2,8 +2,8 @@
 Contributors:      UjW0L
 Donate link: https://www.patreon.com/ujw0l/membership
 Tags:              block, ctc-lite, image-gallery
-Tested up to:      6.5
-Stable tag:        2.2.0
+Tested up to:      6.9
+Stable tag:        2.2.1
 Requires PHP:      7.4.9
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -12,6 +12,17 @@ Gutenberg block to add  image gallery
 
 	== Description ==
 	This plugins lets you add  image gallery with gutenberg block
+
+### What's Next
+
+Explore my other WordPress projects:
+- [CTC Gallery 🎨](https://payhip.com/b/MtyGn) - Four different types of Galleries in same plugin.
+
+- [PicTweak 📸](https://ujwol.gumroad.com/l/nhpynx) - Capture, edit, and upload stunning photos with ease with webcam, all within WordPress.”
+
+- [CT Commerce Lite 🛒](https://wordpress.org/plugins/ctc-lite/) - A block-based eCommerce plugin.
+
+
 	
 	== Installation ==
 	
@@ -53,5 +64,9 @@ Gutenberg block to add  image gallery
 = 2.2.0 =
 *Bug Fixes
 *overlay removed
+
+= 2.2.1 =
+*Bug Fixes
+
 
 
